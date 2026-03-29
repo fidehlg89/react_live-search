@@ -1,37 +1,59 @@
-# React Workshop
+# React Live Search (Modernized)
 
-:fire: This is a workshop for learning how to build React Applications.
+🚀 A premium React application for searching images from PixaBay, modernized with a state-of-the-art tech stack.
 
-## :video_camera: Live Search Demo
-![](live-search-demo.gif)
+## ✨ Features
+*   **Modern UI**: Sleek dark mode design with glassmorphism and smooth animations.
+*   **Fast Development**: Built with Vite for lightning-fast HMR.
+*   **Modern React**: Refactored to functional components using Hooks and React 18 APIs.
+*   **Yarn 4 (Berry)**: Utilizing the latest Yarn version for stable and efficient dependency management.
+*   **Live Search**: Real-time image results from the PixaBay API.
+*   **Pagination**: Smooth navigation through search results.
 
-## Before you Start
-I've branched the repo for individual topics.
-To checkout all branches run: `git branch --all`.
-To checkout individual branch run: `git checkout <branch name>`. From there on you should be good.
+## 📸 Preview
+![Live Search Demo](live-search-demo.gif)
 
-## Branch Name: live-search-react
-## Branch Description:
-Live Search in react application
+## 🛠 Tech Stack
+*   **Framework**: [React 18](https://reactjs.org/)
+*   **Build Tool**: [Vite 5](https://vitejs.dev/)
+*   **Package Manager**: [Yarn 4](https://yarnpkg.com/)
+*   **HTTP Client**: [Axios](https://axios-js.com/)
+*   **API**: [PixaBay API](https://pixabay.com/api/docs/)
 
-## Installation
+## 🚀 Getting Started
 
-1. Clone this repo in `git clone https://github.com/imranhsayed/react-workshop`
+### Installation
 
-2. Run `npm install`
+1.  Clone the repository:
+    ```bash
+    git clone https://github.com/fidehlg89/react_live-search.git
+    cd react_live-search
+    ```
 
-## Useful Links
-1. [Blog Link](https://codeytek.com/live-search-search-react-live-search-in-react-axios-autocomplete-pagination/)
-2. [Pixabay API](https://pixabay.com/api/docs/#api_search_images)
+2.  Install dependencies using Yarn:
+    ```bash
+    yarn install
+    ```
 
-## Video Tutorial :video_camera:
-1. [Tutorial Part One](https://youtu.be/22SAhH5JxYk)
-2. [Tutorial Part Two](https://youtu.be/bv3U-Y3fmsA)
-3. [Pagination Tutorial Part One](https://youtu.be/ANlcnknzc8U)
-4. [Pagination Tutorial Part Two](https://youtu.be/ipRmOO1Mp4s)
+### Development
 
-## Commands
+Run the development server:
+```bash
+yarn dev
+```
 
-- `dev` Runs webpack dev server for development ( in watch mode )
-- `prod` Runs webpack in production mode
+### Production
 
+Build the project for production:
+```bash
+yarn build
+```
+
+Preview the production build:
+```bash
+yarn preview
+```
+
+## 🔗 Useful Links
+1.  [PixaBay API Docs](https://pixabay.com/api/docs/#api_search_images)
+2.  [Original Workshop Inspiration](https://github.com/imranhsayed/react-workshop)
